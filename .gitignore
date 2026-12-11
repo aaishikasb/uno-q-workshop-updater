@@ -1,0 +1,23 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+
+# Board identities, reports, and run output
+.unoq-devices*.tsv
+/batches/
+/board-status*.md
+/board-verification*.json
+*.log
+
+# Optional local caches (metadata and archives must stay together)
+/image-cache/
+/package-cache/
+
+# Generated files
+__pycache__/
+*.py[cod]
+.DS_Store
+.unoq-download-*/
+/packages.tar
+/arduino-cache/

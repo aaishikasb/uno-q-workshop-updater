@@ -1,0 +1,40 @@
+{
+  "architecture": "linux/arm64",
+  "images": [
+    {
+      "file": "01-python-apps-base-0.12.0.tar",
+      "image": "ghcr.io/arduino/app-bricks/python-apps-base:0.12.0",
+      "image_id": "sha256:22b878f2712b7b2fe0fddaa677393886045746819e127615cafca4c63b306015",
+      "bytes": 915978240,
+      "sha256": "09cf549b34bb2ec136837c2972103db70bad3460a5c7e88fe03ec818de100c74"
+    },
+    {
+      "file": "02-ei-models-runner-0.12.1.tar",
+      "image": "ghcr.io/arduino/app-bricks/ei-models-runner:0.12.1",
+      "image_id": "sha256:0cace99ddd384adcc7557464870422aeaffa9c271887d5acb1f220ebee9b770e",
+      "bytes": 1052160000,
+      "sha256": "fb49f7795e7b75f867ac72ace31deabb7242aa487425b71119bc4a7fa1f84b36"
+    },
+    {
+      "file": "03-influxdb-2.7-alpine.tar",
+      "image": "influxdb:2.7-alpine",
+      "image_id": "sha256:81a53e86cb3506f8bb853a46b6655c04d7f48747acf176743b9b5092cd1755f5",
+      "bytes": 189419520,
+      "sha256": "02b8fd053f109da77b52bbfdd85462ae3e4134b22e396dc2f27a2248d081f6f0"
+    },
+    {
+      "file": "04-llamacpp-runner-0.12.1.tar",
+      "image": "ghcr.io/arduino/app-bricks/llamacpp-runner:0.12.1",
+      "image_id": "sha256:6cd1b18bdcb97180270f2725de6c7459d47395b805d9df610d3758ba55bbf2cd",
+      "bytes": 201748480,
+      "sha256": "a3b4a5156d36a2b51abb6aa61174377123bdf5bf05bb6cd8d88f2026c35797ed"
+    },
+    {
+      "file": "05-models-downloader-0.12.0.tar",
+      "image": "ghcr.io/arduino/app-bricks/models-downloader:0.12.0",
+      "image_id": "sha256:6dac736dc0de056584c278b15408a2a9f684149712877853c40c9f66f53ab7c9",
+      "bytes": 221665280,
+      "sha256": "9e83a5c9c5dba4f8b4ae498763a7eeee5fe82c181daa651e458a2560d7239c48"
+    }
+  ]
+}
